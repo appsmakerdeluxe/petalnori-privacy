@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3A5A40" />
+      <stop offset="100%" stop-color="#283E2D" />
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#84A98C" />
+      <stop offset="100%" stop-color="#52796F" />
+    </linearGradient>
+    <linearGradient id="peachGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7B297" />
+      <stop offset="100%" stop-color="#F4845F" />
+    </linearGradient>
+    <linearGradient id="lavenderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BDB2FF" />
+      <stop offset="100%" stop-color="#9C89B8" />
+    </linearGradient>
+    <radialGradient id="sunGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE49E" />
+      <stop offset="100%" stop-color="#E9B44C" />
+    </radialGradient>
+  </defs>
+  <!-- Background Rounded Shield -->
+  <rect width="128" height="128" rx="28" fill="url(#bgGrad)" />
+  <!-- Gentle Soil/Pot Arch -->
+  <ellipse cx="64" cy="102" rx="36" ry="10" fill="#203023" opacity="0.6" />
+  <!-- Leaves -->
+  <path d="M 64 82 C 40 82 32 64 36 50 C 48 54 58 66 64 82 Z" fill="url(#leafGrad)" />
+  <path d="M 64 82 C 88 82 96 64 92 50 C 80 54 70 66 64 82 Z" fill="url(#leafGrad)" />
+  <!-- Petals (Lavender & Peach) -->
+  <path d="M 64 60 C 50 40 54 22 64 16 C 74 22 78 40 64 60 Z" fill="url(#peachGrad)" />
+  <path d="M 64 60 C 44 48 26 56 22 66 C 30 74 48 72 64 60 Z" fill="url(#lavenderGrad)" opacity="0.95" />
+  <path d="M 64 60 C 84 48 102 56 106 66 C 98 74 80 72 64 60 Z" fill="url(#lavenderGrad)" opacity="0.95" />
+  <path d="M 64 60 C 48 70 38 88 46 96 C 56 94 62 78 64 60 Z" fill="url(#peachGrad)" />
+  <path d="M 64 60 C 80 70 90 88 82 96 C 72 94 66 78 64 60 Z" fill="url(#peachGrad)" />
+  <!-- Golden Sun Core -->
+  <circle cx="64" cy="60" r="14" fill="url(#sunGrad)" stroke="#FFFFFF" stroke-width="2.5" />
+  <circle cx="64" cy="60" r="5" fill="#FFFFFF" opacity="0.7" />
+</svg>
